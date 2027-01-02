@@ -1,8 +1,8 @@
 {
   "destination_last_posted": {
     "BCN": "2027-01-01",
-    "EZE": "2026-12-30",
-    "CDG": "2026-12-31",
+    "EZE": "2027-01-02",
+    "CDG": "2027-01-02",
     "LIS": "2026-12-31",
     "PUJ": "2026-12-31",
     "BKK": "2026-12-31",
@@ -586,7 +586,11 @@
       "Oceania": 4,
       "Africa": 1,
       "Asia": 1
+    },
+    "2027-01-02": {
+      "Europe": 1,
+      "South America": 3
     }
   },
-  "deal_of_the_day_date": "2027-01-01"
+  "deal_of_the_day_date": "2027-01-02"
 }
